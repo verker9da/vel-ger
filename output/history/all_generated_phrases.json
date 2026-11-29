@@ -6881,7 +6881,28 @@
       "transliteration": "Kleine Schritte zählen, auch im Stress.",
       "category": "Success",
       "generated_at": "2026-11-29T11:08:44.954522"
+    },
+    {
+      "english": "Where can I find a good jacket?",
+      "german": "Wo finde ich eine gute Jacke?",
+      "transliteration": "Wo fain-de ich ai-ne go-te ja-ke",
+      "category": "Clothes",
+      "generated_at": "2026-11-29T18:30:08.228429"
+    },
+    {
+      "english": "This shirt fits me perfectly.",
+      "german": "Dieses Hemd passt mir perfekt.",
+      "transliteration": "Di-ze-s hemd past mir per-fekt",
+      "category": "Clothes",
+      "generated_at": "2026-11-29T18:30:08.228441"
+    },
+    {
+      "english": "I need new shoes for work.",
+      "german": "Ich brauche neue Schuhe für die Arbeit.",
+      "transliteration": "Ich brau-che nue-e schu-he für di ar-bait",
+      "category": "Clothes",
+      "generated_at": "2026-11-29T18:30:08.228443"
     }
   ],
-  "last_updated": "2026-11-29T11:08:44.954524"
+  "last_updated": "2026-11-29T18:30:08.228445"
 }
