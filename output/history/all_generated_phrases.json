@@ -6839,7 +6839,28 @@
       "transliteration": "Kleiner Erfolg jetzt, größere Sicherheit kommt.",
       "category": "Self Improvement",
       "generated_at": "2026-11-28T17:56:39.543538"
+    },
+    {
+      "english": "Help me, please, I'm in danger.",
+      "german": "Helfen Sie mir bitte, ich bin in Gefahr.",
+      "transliteration": "Helfen Sie mir bitte, ich bin in Ge-fahr",
+      "category": "Emergency",
+      "generated_at": "2026-11-29T02:46:55.933890"
+    },
+    {
+      "english": "Stop, right now, call an ambulance!",
+      "german": "Halt, sofort, rufen Sie einen Krankenwagen!",
+      "transliteration": "Halt, so-fort, ru-fen Sie ei-nen Kran-ken-wah-gen",
+      "category": "Emergency",
+      "generated_at": "2026-11-29T02:46:55.933902"
+    },
+    {
+      "english": "Fire! Please, get everyone out.",
+      "german": "Feuer! Bitte, bringen Sie alle raus.",
+      "transliteration": "Feu-er! Bit-te, brin-gen Sie al-le raus",
+      "category": "Emergency",
+      "generated_at": "2026-11-29T02:46:55.933904"
     }
   ],
-  "last_updated": "2026-11-28T17:56:39.543540"
+  "last_updated": "2026-11-29T02:46:55.933906"
 }
