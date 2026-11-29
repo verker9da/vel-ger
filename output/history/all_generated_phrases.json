@@ -6860,7 +6860,28 @@
       "transliteration": "Feu-er! Bit-te, brin-gen Sie al-le raus",
       "category": "Emergency",
       "generated_at": "2026-11-29T02:46:55.933904"
+    },
+    {
+      "english": "You’re improving, one lesson at a time.",
+      "german": "Du lernst, Lektion für Lektion.",
+      "transliteration": "Du lernst, Lektion für Lektion.",
+      "category": "Success",
+      "generated_at": "2026-11-29T11:08:44.954506"
+    },
+    {
+      "english": "Take it easy, then try again.",
+      "german": "Nimm dir Zeit, und versuch es nochmal.",
+      "transliteration": "Nimm dir Zeit, und versuch es nochmal.",
+      "category": "Success",
+      "generated_at": "2026-11-29T11:08:44.954521"
+    },
+    {
+      "english": "Small steps count, even when busy.",
+      "german": "Kleine Schritte zählen, auch im Stress.",
+      "transliteration": "Kleine Schritte zählen, auch im Stress.",
+      "category": "Success",
+      "generated_at": "2026-11-29T11:08:44.954522"
     }
   ],
-  "last_updated": "2026-11-29T02:46:55.933906"
+  "last_updated": "2026-11-29T11:08:44.954524"
 }
