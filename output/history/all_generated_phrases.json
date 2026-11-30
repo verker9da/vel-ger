@@ -6944,7 +6944,28 @@
       "transliteration": "Dee ge-buhr über-rasht mich yed-en mo-nat",
       "category": "Finance",
       "generated_at": "2026-11-30T12:31:09.089604"
+    },
+    {
+      "english": "Hi, where is the train station?",
+      "german": "Hallo, wo ist der Bahnhof?",
+      "transliteration": "Haa-lo, vo ist der Bahn-hohf?",
+      "category": "Travel",
+      "generated_at": "2026-11-30T23:06:45.706817"
+    },
+    {
+      "english": "Excuse me, how do I get there?",
+      "german": "Entschuldigung, wie komme ich dorthin?",
+      "transliteration": "Ent-schul-di-gung, wie kom-me ich dor-tin?",
+      "category": "Travel",
+      "generated_at": "2026-11-30T23:06:45.706833"
+    },
+    {
+      "english": "Is this seat taken, by chance?",
+      "german": "Ist dieser Platz frei, vielleicht?",
+      "transliteration": "Ist die-zer Platz frei, viel-leicht?",
+      "category": "Travel",
+      "generated_at": "2026-11-30T23:06:45.706835"
     }
   ],
-  "last_updated": "2026-11-30T12:31:09.089606"
+  "last_updated": "2026-11-30T23:06:45.706837"
 }
