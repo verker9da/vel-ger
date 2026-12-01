@@ -6986,7 +6986,28 @@
       "transliteration": "Das fer-SHTAY-eh ich nisht.",
       "category": "Basic Phrases",
       "generated_at": "2026-12-01T10:23:11.006706"
+    },
+    {
+      "english": "I like blue a lot, today.",
+      "german": "Ich mag Blau heute sehr.",
+      "transliteration": "Ikh mag Blah-oo hoy-te sehr",
+      "category": "Colors",
+      "generated_at": "2026-12-01T20:02:17.693051"
+    },
+    {
+      "english": "That shirt looks red and bold.",
+      "german": "Dieses Hemd sieht rot und kräftig aus.",
+      "transliteration": "Diz-es hempt sieht rot unt kref-tik ous",
+      "category": "Colors",
+      "generated_at": "2026-12-01T20:02:17.693063"
+    },
+    {
+      "english": "Her lipstick is a perfect pink.",
+      "german": "Ihr Lippenstift ist ein perfektes Pink.",
+      "transliteration": "Ihr lip-en-shtift ist ein perfek-tes pink",
+      "category": "Colors",
+      "generated_at": "2026-12-01T20:02:17.693065"
     }
   ],
-  "last_updated": "2026-12-01T10:23:11.006710"
+  "last_updated": "2026-12-01T20:02:17.693067"
 }
