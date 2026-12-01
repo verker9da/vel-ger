@@ -6965,7 +6965,28 @@
       "transliteration": "Ist die-zer Platz frei, viel-leicht?",
       "category": "Travel",
       "generated_at": "2026-11-30T23:06:45.706835"
+    },
+    {
+      "english": "Hello, how are you doing?",
+      "german": "Hallo, wie geht es dir?",
+      "transliteration": "Hallo, vee gayt es deer?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-01T10:23:11.006694"
+    },
+    {
+      "english": "Thanks a lot for your help.",
+      "german": "Vielen Dank für deine Hilfe.",
+      "transliteration": "Fee-len dank feer dyne-eh HIL-feh.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-01T10:23:11.006704"
+    },
+    {
+      "english": "I don't understand that.",
+      "german": "Das verstehe ich nicht.",
+      "transliteration": "Das fer-SHTAY-eh ich nisht.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-01T10:23:11.006706"
     }
   ],
-  "last_updated": "2026-11-30T23:06:45.706837"
+  "last_updated": "2026-12-01T10:23:11.006710"
 }
