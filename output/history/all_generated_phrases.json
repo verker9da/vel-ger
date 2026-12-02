@@ -7028,7 +7028,28 @@
       "transliteration": "Mein tsorn wird lei-zer, ich väh-le sanft-heit",
       "category": "Forgiveness",
       "generated_at": "2026-12-02T07:33:02.532005"
+    },
+    {
+      "english": "I wake up, then I open my eyes.",
+      "german": "Ich wache auf, dann öffne ich die Augen.",
+      "transliteration": "Ik vay-ke ouf, dann oef-ne ik die ou-gen",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-02T17:12:17.023158"
+    },
+    {
+      "english": "I get up, slowly, after the alarm.",
+      "german": "Ich stehe auf, langsam, nach dem Wecker.",
+      "transliteration": "Ik shtay-uhf ouf, langsam, nahkh dem Vekh-ker",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-02T17:12:17.023174"
+    },
+    {
+      "english": "I wash my face, and I feel fresh.",
+      "german": "Ich wasche mir das Gesicht, und fühl mich frisch.",
+      "transliteration": "Ik vashe mir das gezisht, und feel mikh frish",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-02T17:12:17.023176"
     }
   ],
-  "last_updated": "2026-12-02T07:33:02.532006"
+  "last_updated": "2026-12-02T17:12:17.023177"
 }
