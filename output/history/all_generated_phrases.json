@@ -7091,7 +7091,28 @@
       "transliteration": "Kannst du mir kurz hel-fen?",
       "category": "Work",
       "generated_at": "2026-12-03T12:16:30.207673"
+    },
+    {
+      "english": "It's raining right now, bring an umbrella.",
+      "german": "Es regnet gerade, nimm einen Schirm.",
+      "transliteration": "Es regnet gerade, nimm einen Schirm.",
+      "category": "Weather",
+      "generated_at": "2026-12-03T21:19:13.794402"
+    },
+    {
+      "english": "The weather is nice today, let's go out.",
+      "german": "Heute ist das Wetter schön, wir gehen raus.",
+      "transliteration": "Heute ist das Wetter schön, wir gehen raus.",
+      "category": "Weather",
+      "generated_at": "2026-12-03T21:19:13.794418"
+    },
+    {
+      "english": "Looks like a storm is coming soon.",
+      "german": "Bald kommt bestimmt ein Gewitter.",
+      "transliteration": "Bald kommt bestimmt ein Gewitter.",
+      "category": "Weather",
+      "generated_at": "2026-12-03T21:19:13.794420"
     }
   ],
-  "last_updated": "2026-12-03T12:16:30.207675"
+  "last_updated": "2026-12-03T21:19:13.794422"
 }
