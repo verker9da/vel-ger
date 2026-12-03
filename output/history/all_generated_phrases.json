@@ -7070,7 +7070,28 @@
       "transliteration": "Lass es gruselig sein, geh trotzdem weiter.",
       "category": "Courage",
       "generated_at": "2026-12-03T01:12:27.046708"
+    },
+    {
+      "english": "Good morning, see you later.",
+      "german": "Guten Morgen, bis später.",
+      "transliteration": "Goo-ten Mor-gen, bis spä-ter.",
+      "category": "Work",
+      "generated_at": "2026-12-03T12:16:30.207653"
+    },
+    {
+      "english": "Sorry, I’m running a bit late.",
+      "german": "Entschuldigung, ich bin ein bisschen spät.",
+      "transliteration": "Ent-schul-dig-ung, ich bin ein bis-chen spät.",
+      "category": "Work",
+      "generated_at": "2026-12-03T12:16:30.207670"
+    },
+    {
+      "english": "Can you help me for a moment?",
+      "german": "Kannst du mir kurz helfen?",
+      "transliteration": "Kannst du mir kurz hel-fen?",
+      "category": "Work",
+      "generated_at": "2026-12-03T12:16:30.207673"
     }
   ],
-  "last_updated": "2026-12-03T01:12:27.046710"
+  "last_updated": "2026-12-03T12:16:30.207675"
 }
