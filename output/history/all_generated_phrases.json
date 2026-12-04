@@ -7133,7 +7133,28 @@
       "transliteration": "Ich wähle Ruhe, auch wenn viel los ist.",
       "category": "Inner Peace",
       "generated_at": "2026-12-04T10:54:44.216705"
+    },
+    {
+      "english": "My laptop keeps freezing, again tonight.",
+      "german": "Mein Laptop hängt sich wieder auf, heut Nacht.",
+      "transliteration": "Mein Laptop hängt sich wieder auf, heut Nacht",
+      "category": "Technology",
+      "generated_at": "2026-12-04T18:41:40.792209"
+    },
+    {
+      "english": "This app won't open, it's stuck.",
+      "german": "Diese App geht nicht auf, sie hängt.",
+      "transliteration": "Diese App geht nicht auf, sie hängt",
+      "category": "Technology",
+      "generated_at": "2026-12-04T18:41:40.792222"
+    },
+    {
+      "english": "I just connected, but no internet appears.",
+      "german": "Ich bin gerade verbunden, aber kein Internet.",
+      "transliteration": "Ich bin gerade verbunden, aber kein Internet",
+      "category": "Technology",
+      "generated_at": "2026-12-04T18:41:40.792223"
     }
   ],
-  "last_updated": "2026-12-04T10:54:44.216707"
+  "last_updated": "2026-12-04T18:41:40.792225"
 }
