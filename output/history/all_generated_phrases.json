@@ -7196,7 +7196,28 @@
       "transliteration": "Wir brauchen vier stühle mehr, jetzt",
       "category": "Numbers",
       "generated_at": "2026-12-05T11:17:37.370416"
+    },
+    {
+      "english": "Hi, do you have a table for two?",
+      "german": "Entschuldigung, haben Sie einen Tisch für zwei?",
+      "transliteration": "Ent-schul-di-gung, ha-ben Sie ei-nen Tisch für zwei?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-05T18:38:12.006338"
+    },
+    {
+      "english": "We’re ready to order, thank you.",
+      "german": "Wir sind bereit zu bestellen, danke schön.",
+      "transliteration": "Wir sind be-reit zu be-stel-len, dan-ke schön.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-05T18:38:12.006353"
+    },
+    {
+      "english": "Could we have the menu, please?",
+      "german": "Könnten wir bitte die Speisekarte bekommen?",
+      "transliteration": "Könn-ten wir bit-te die Spei-se-kar-te be-kom-men?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-05T18:38:12.006354"
     }
   ],
-  "last_updated": "2026-12-05T11:17:37.370420"
+  "last_updated": "2026-12-05T18:38:12.006356"
 }
