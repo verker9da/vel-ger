@@ -7175,7 +7175,28 @@
       "transliteration": "Hör mit dem Scrollen auf, konzentrier dich.",
       "category": "Growth",
       "generated_at": "2026-12-05T03:17:51.991930"
+    },
+    {
+      "english": "I have two tickets, please.",
+      "german": "Ich habe zwei Tickets, bitte.",
+      "transliteration": "Ich habe zwei tickets, bitte",
+      "category": "Numbers",
+      "generated_at": "2026-12-05T11:17:37.370402"
+    },
+    {
+      "english": "Give me three coffees to go.",
+      "german": "Gib mir drei Kaffee zum Mitnehmen.",
+      "transliteration": "Gib mir drei kaffe zum mitnehmen",
+      "category": "Numbers",
+      "generated_at": "2026-12-05T11:17:37.370414"
+    },
+    {
+      "english": "We need four more chairs, now.",
+      "german": "Wir brauchen vier Stühle mehr, jetzt.",
+      "transliteration": "Wir brauchen vier stühle mehr, jetzt",
+      "category": "Numbers",
+      "generated_at": "2026-12-05T11:17:37.370416"
     }
   ],
-  "last_updated": "2026-12-05T03:17:51.991932"
+  "last_updated": "2026-12-05T11:17:37.370420"
 }
