@@ -7238,7 +7238,28 @@
       "transliteration": "Mach den nächs-ten Schritt, gleich je-tzt.",
       "category": "Purpose",
       "generated_at": "2026-12-06T02:56:14.378295"
+    },
+    {
+      "english": "That dog looks friendly today.",
+      "german": "Der Hund sieht heute freundlich aus.",
+      "transliteration": "Der HOOND sieht hoyte FROYND-likh aus",
+      "category": "Animals",
+      "generated_at": "2026-12-06T11:02:39.134770"
+    },
+    {
+      "english": "My cat is napping right now.",
+      "german": "Meine Katze schläft gerade.",
+      "transliteration": "MEYE KAT-se schläft GRAH-de",
+      "category": "Animals",
+      "generated_at": "2026-12-06T11:02:39.134786"
+    },
+    {
+      "english": "The bird is singing outside.",
+      "german": "Der Vogel singt draußen.",
+      "transliteration": "Der VOH-gel zingt DROU-sen",
+      "category": "Animals",
+      "generated_at": "2026-12-06T11:02:39.134787"
     }
   ],
-  "last_updated": "2026-12-06T02:56:14.378297"
+  "last_updated": "2026-12-06T11:02:39.134788"
 }
