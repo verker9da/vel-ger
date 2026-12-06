@@ -7217,7 +7217,28 @@
       "transliteration": "Könn-ten wir bit-te die Spei-se-kar-te be-kom-men?",
       "category": "Restaurant",
       "generated_at": "2026-12-05T18:38:12.006354"
+    },
+    {
+      "english": "Start small, then keep going, quietly.",
+      "german": "Fang klein an, und bleib dran, ruhig.",
+      "transliteration": "Fang klein an, und bleib dran, ruhig.",
+      "category": "Purpose",
+      "generated_at": "2026-12-06T02:56:14.378279"
+    },
+    {
+      "english": "Choose progress, not perfection, today.",
+      "german": "Wähl Fortschritt statt Perfektion, heute.",
+      "transliteration": "Wähl Fort-schritt statt Per-fek-ti-on, heu-te.",
+      "category": "Purpose",
+      "generated_at": "2026-12-06T02:56:14.378294"
+    },
+    {
+      "english": "Do the next step, right now.",
+      "german": "Mach den nächsten Schritt, gleich jetzt.",
+      "transliteration": "Mach den nächs-ten Schritt, gleich je-tzt.",
+      "category": "Purpose",
+      "generated_at": "2026-12-06T02:56:14.378295"
     }
   ],
-  "last_updated": "2026-12-05T18:38:12.006356"
+  "last_updated": "2026-12-06T02:56:14.378297"
 }
