@@ -7259,7 +7259,28 @@
       "transliteration": "Der VOH-gel zingt DROU-sen",
       "category": "Animals",
       "generated_at": "2026-12-06T11:02:39.134787"
+    },
+    {
+      "english": "Merry Christmas, and happy new year!",
+      "german": "Frohe Weihnachten, und ein gutes neues Jahr!",
+      "transliteration": "FRO-he WEIhn-achten, und EIN gu-tes NOY-es JAR!",
+      "category": "Holidays",
+      "generated_at": "2026-12-06T18:30:30.356774"
+    },
+    {
+      "english": "Happy holidays, I hope you're doing great.",
+      "german": "Schöne Feiertage, ich hoffe, es geht dir gut.",
+      "transliteration": "SCHÖ-ne FEI-er-tah-ge, ich HOFFE, es GEHT dir gut",
+      "category": "Holidays",
+      "generated_at": "2026-12-06T18:30:30.356786"
+    },
+    {
+      "english": "Have a wonderful holiday season, take care.",
+      "german": "Genieß die Feiertage, pass gut auf dich auf.",
+      "transliteration": "GeNIEß die FEI-er-tah-ge, PASS gut auf dich auf",
+      "category": "Holidays",
+      "generated_at": "2026-12-06T18:30:30.356788"
     }
   ],
-  "last_updated": "2026-12-06T11:02:39.134788"
+  "last_updated": "2026-12-06T18:30:30.356790"
 }
