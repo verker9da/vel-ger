@@ -7322,7 +7322,28 @@
       "transliteration": "Fee-len dank, doo hast meer veark-lich geh- hol-fen",
       "category": "Culture",
       "generated_at": "2026-12-07T12:17:07.008229"
+    },
+    {
+      "english": "I’ve got this, one sentence at a time.",
+      "german": "Ich schaffe das, einen Satz nach dem anderen.",
+      "transliteration": "Ikh schaffe das, eine-n Satz nach dem andern",
+      "category": "Confidence",
+      "generated_at": "2026-12-07T23:34:27.896184"
+    },
+    {
+      "english": "Take a breath, then speak naturally.",
+      "german": "Atme kurz ein, und sprich ganz natürlich.",
+      "transliteration": "Atme kurz ein, und sprikh ganz natyurlihh",
+      "category": "Confidence",
+      "generated_at": "2026-12-07T23:34:27.896199"
+    },
+    {
+      "english": "Even if I hesitate, I keep going.",
+      "german": "Wenn ich zögere, mache ich trotzdem weiter.",
+      "transliteration": "Wenn ikh zögere, mache ikh trotzdem weiter",
+      "category": "Confidence",
+      "generated_at": "2026-12-07T23:34:27.896200"
     }
   ],
-  "last_updated": "2026-12-07T12:17:07.008230"
+  "last_updated": "2026-12-07T23:34:27.896202"
 }
