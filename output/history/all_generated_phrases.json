@@ -7301,7 +7301,28 @@
       "transliteration": "Sag dir, ich lerne, nicht ich scheitere.",
       "category": "Inspiration",
       "generated_at": "2026-12-07T02:59:11.366506"
+    },
+    {
+      "english": "I love this city, it feels so lively.",
+      "german": "Ich liebe diese Stadt, sie ist so lebendig.",
+      "transliteration": "Ikh lee-beh dezee shtatt, zee ist zoh leh-bendig",
+      "category": "Culture",
+      "generated_at": "2026-12-07T12:17:07.008215"
+    },
+    {
+      "english": "Excuse me, where is the nearest bakery?",
+      "german": "Entschuldigung, wo ist die nächste Bäckerei?",
+      "transliteration": "Ent-shul-dee-goong, voh ist dee nechste BAE-keh-ry",
+      "category": "Culture",
+      "generated_at": "2026-12-07T12:17:07.008227"
+    },
+    {
+      "english": "Thanks a lot, you really helped me.",
+      "german": "Vielen Dank, du hast mir wirklich geholfen.",
+      "transliteration": "Fee-len dank, doo hast meer veark-lich geh- hol-fen",
+      "category": "Culture",
+      "generated_at": "2026-12-07T12:17:07.008229"
     }
   ],
-  "last_updated": "2026-12-07T02:59:11.366508"
+  "last_updated": "2026-12-07T12:17:07.008230"
 }
