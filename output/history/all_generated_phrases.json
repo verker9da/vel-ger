@@ -7385,7 +7385,28 @@
       "transliteration": "Der beat ist so eingae-ngig, wow",
       "category": "Music",
       "generated_at": "2026-12-08T13:46:17.443469"
+    },
+    {
+      "english": "Please go ahead, I’ll wait.",
+      "german": "Bitte, geh voran, ich warte.",
+      "transliteration": "Bit-te, geh vor-an, ich war-te",
+      "category": "Kindness",
+      "generated_at": "2026-12-08T21:44:34.260076"
+    },
+    {
+      "english": "If you need help, just ask.",
+      "german": "Wenn du Hilfe brauchst, sag einfach Bescheid.",
+      "transliteration": "Wenn du hil-fe brauchst, sag ein-fach be-scheid",
+      "category": "Kindness",
+      "generated_at": "2026-12-08T21:44:34.260087"
+    },
+    {
+      "english": "Thank you, that really means a lot.",
+      "german": "Danke dir, das bedeutet mir viel.",
+      "transliteration": "Dan-ke dir, das be-deu-tet mir viel",
+      "category": "Kindness",
+      "generated_at": "2026-12-08T21:44:34.260101"
     }
   ],
-  "last_updated": "2026-12-08T13:46:17.443470"
+  "last_updated": "2026-12-08T21:44:34.260103"
 }
