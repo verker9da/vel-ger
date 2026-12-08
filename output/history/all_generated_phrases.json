@@ -7364,7 +7364,28 @@
       "transliteration": "Ich stüt-ze mich auf Hoff-nung, nur kurz.",
       "category": "Hope",
       "generated_at": "2026-12-08T07:23:46.261470"
+    },
+    {
+      "english": "I love this song, it’s perfect.",
+      "german": "Ich liebe dieses Lied, es ist perfekt.",
+      "transliteration": "Ikh leebe diesez leet, es ist perfekt",
+      "category": "Music",
+      "generated_at": "2026-12-08T13:46:17.443453"
+    },
+    {
+      "english": "Turn it up a little, please.",
+      "german": "Mach es ein bisschen lauter, bitte.",
+      "transliteration": "Mach es ein bisshen lauter, bitte",
+      "category": "Music",
+      "generated_at": "2026-12-08T13:46:17.443468"
+    },
+    {
+      "english": "That beat is so catchy, wow.",
+      "german": "Der Beat ist so eingängig, wow.",
+      "transliteration": "Der beat ist so eingae-ngig, wow",
+      "category": "Music",
+      "generated_at": "2026-12-08T13:46:17.443469"
     }
   ],
-  "last_updated": "2026-12-08T07:23:46.261472"
+  "last_updated": "2026-12-08T13:46:17.443470"
 }
