@@ -7343,7 +7343,28 @@
       "transliteration": "Wenn ikh zögere, mache ikh trotzdem weiter",
       "category": "Confidence",
       "generated_at": "2026-12-07T23:34:27.896200"
+    },
+    {
+      "english": "Hope says, I can try again.",
+      "german": "Hoffnung sagt, ich kann es nochmal versuchen.",
+      "transliteration": "Hoff-nung sagt, ich kann es nochmal ver-suchen.",
+      "category": "Hope",
+      "generated_at": "2026-12-08T07:23:46.261453"
+    },
+    {
+      "english": "In the dark, I still hope.",
+      "german": "Im Dunkeln hoffe ich trotzdem weiter.",
+      "transliteration": "Im Dun-keln hoffe ich trotz-dem wei-ter.",
+      "category": "Hope",
+      "generated_at": "2026-12-08T07:23:46.261469"
+    },
+    {
+      "english": "I lean on hope, one breath.",
+      "german": "Ich stütze mich auf Hoffnung, nur kurz.",
+      "transliteration": "Ich stüt-ze mich auf Hoff-nung, nur kurz.",
+      "category": "Hope",
+      "generated_at": "2026-12-08T07:23:46.261470"
     }
   ],
-  "last_updated": "2026-12-07T23:34:27.896202"
+  "last_updated": "2026-12-08T07:23:46.261472"
 }
