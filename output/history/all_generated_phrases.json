@@ -7427,7 +7427,28 @@
       "transliteration": "Zai zu-erst freund-lich, dann er-klä-re es.",
       "category": "Wisdom",
       "generated_at": "2026-12-09T06:21:06.642987"
+    },
+    {
+      "english": "It’s okay, slow down a bit.",
+      "german": "Es ist okay, komm ein bisschen runter.",
+      "transliteration": "Es ist okay, komm ein biss-chen run-ter",
+      "category": "Patience",
+      "generated_at": "2026-12-09T15:39:59.737926"
+    },
+    {
+      "english": "Wait, it’ll click sooner than you think.",
+      "german": "Warte ab, es klickt früher als du denkst.",
+      "transliteration": "Var-te ab, es klikt frü-her als du denkst",
+      "category": "Patience",
+      "generated_at": "2026-12-09T15:39:59.737939"
+    },
+    {
+      "english": "Keep breathing, nothing urgent right now.",
+      "german": "Atme weiter, es ist nichts Dringendes jetzt.",
+      "transliteration": "At-me wei-ter, es ist nichts dring-èn-des jetzt",
+      "category": "Patience",
+      "generated_at": "2026-12-09T15:39:59.737941"
     }
   ],
-  "last_updated": "2026-12-09T06:21:06.642990"
+  "last_updated": "2026-12-09T15:39:59.737942"
 }
