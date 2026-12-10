@@ -7448,7 +7448,28 @@
       "transliteration": "At-me wei-ter, es ist nichts dring-èn-des jetzt",
       "category": "Patience",
       "generated_at": "2026-12-09T15:39:59.737941"
+    },
+    {
+      "english": "Even if it hurts, I keep going.",
+      "german": "Auch wenn es wehtut, ich mache weiter.",
+      "transliteration": "Oauch wenn es vay-toot, ich ma-khe vay-ter.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-10T00:36:23.304556"
+    },
+    {
+      "english": "I stumble, then I try a new way.",
+      "german": "Ich stolpere, dann versuche ich einen neuen Weg.",
+      "transliteration": "Ich stol-pe-re, dan fer-su-khe ich ei-nen noy-en vek.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-10T00:36:23.304568"
+    },
+    {
+      "english": "I don’t quit, I just slow down.",
+      "german": "Ich gebe nicht auf, ich werde nur langsamer.",
+      "transliteration": "Ich ge-be nikh-t auf, ich vayr-de nur langs-ah-mer.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-10T00:36:23.304570"
     }
   ],
-  "last_updated": "2026-12-09T15:39:59.737942"
+  "last_updated": "2026-12-10T00:36:23.304571"
 }
