@@ -7469,7 +7469,28 @@
       "transliteration": "Ich ge-be nikh-t auf, ich vayr-de nur langs-ah-mer.",
       "category": "Perseverance",
       "generated_at": "2026-12-10T00:36:23.304570"
+    },
+    {
+      "english": "You’ve got this, even if it’s messy.",
+      "german": "Du schaffst das, auch wenn’s chaotisch ist.",
+      "transliteration": "Du schaft das, auch wenn's chaotisch ist.",
+      "category": "Motivation",
+      "generated_at": "2026-12-10T10:08:35.060388"
+    },
+    {
+      "english": "One short lesson beats no practice today.",
+      "german": "Eine kurze Lektion schlägt heutiges Nichtstun.",
+      "transliteration": "Eine kurze Lektion schlägt heutiges Nichtstun.",
+      "category": "Motivation",
+      "generated_at": "2026-12-10T10:08:35.060401"
+    },
+    {
+      "english": "Start small, your brain will catch on.",
+      "german": "Fang klein an, dein Kopf macht mit.",
+      "transliteration": "Fang klein an, dein Kopf macht mit.",
+      "category": "Motivation",
+      "generated_at": "2026-12-10T10:08:35.060402"
     }
   ],
-  "last_updated": "2026-12-10T00:36:23.304571"
+  "last_updated": "2026-12-10T10:08:35.060405"
 }
