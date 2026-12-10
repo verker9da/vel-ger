@@ -7490,7 +7490,28 @@
       "transliteration": "Fang klein an, dein Kopf macht mit.",
       "category": "Motivation",
       "generated_at": "2026-12-10T10:08:35.060402"
+    },
+    {
+      "english": "We’re dating, it’s going well.",
+      "german": "Wir sind zusammen, es läuft gut.",
+      "transliteration": "Vir sind ootsammen, es läuft goot",
+      "category": "Relationships",
+      "generated_at": "2026-12-10T17:24:50.922938"
+    },
+    {
+      "english": "My girlfriend texts me when she’s busy.",
+      "german": "Meine Freundin schreibt mir, wenn sie beschäftigt ist.",
+      "transliteration": "Mine fruendin schreibt mir, wenn zie beshäftigt ist",
+      "category": "Relationships",
+      "generated_at": "2026-12-10T17:24:50.922953"
+    },
+    {
+      "english": "I miss you, even on busy days.",
+      "german": "Ich vermisse dich, auch an stressigen Tagen.",
+      "transliteration": "Ikh vermisse dich, auch an stresigen tagen",
+      "category": "Relationships",
+      "generated_at": "2026-12-10T17:24:50.922954"
     }
   ],
-  "last_updated": "2026-12-10T10:08:35.060405"
+  "last_updated": "2026-12-10T17:24:50.922956"
 }
