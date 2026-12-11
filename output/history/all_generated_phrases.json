@@ -7511,7 +7511,28 @@
       "transliteration": "Ikh vermisse dich, auch an stresigen tagen",
       "category": "Relationships",
       "generated_at": "2026-12-10T17:24:50.922954"
+    },
+    {
+      "english": "Let it sparkle, today feels kinder.",
+      "german": "Lass es funkeln, heute fühlt es sich leichter an.",
+      "transliteration": "Lass es FUN-keln, HOU-te fühlt es sich LEICH-ter an.",
+      "category": "Joy",
+      "generated_at": "2026-12-11T03:07:45.480079"
+    },
+    {
+      "english": "I notice small things, and smile.",
+      "german": "Ich merke die kleinen Dinge, und lache.",
+      "transliteration": "Ich MER-ke die KLEi-nen DIN-ge, und LA-che.",
+      "category": "Joy",
+      "generated_at": "2026-12-11T03:07:45.480089"
+    },
+    {
+      "english": "Joy finds me when I pause.",
+      "german": "Die Freude findet mich, wenn ich innehalte.",
+      "transliteration": "Die FREU-de fin-det mich, wenn ich IN-ne-hal-te.",
+      "category": "Joy",
+      "generated_at": "2026-12-11T03:07:45.480091"
     }
   ],
-  "last_updated": "2026-12-10T17:24:50.922956"
+  "last_updated": "2026-12-11T03:07:45.480093"
 }
