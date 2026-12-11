@@ -7532,7 +7532,28 @@
       "transliteration": "Die FREU-de fin-det mich, wenn ich IN-ne-hal-te.",
       "category": "Joy",
       "generated_at": "2026-12-11T03:07:45.480091"
+    },
+    {
+      "english": "My mom is cooking dinner tonight.",
+      "german": "Meine Mama kocht heute Abend das Abendessen.",
+      "transliteration": "Maine Mama kocht hoyte Abend das Abendessen.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-11T11:21:12.018698"
+    },
+    {
+      "english": "Dad, can you help me please?",
+      "german": "Papa, kannst du mir bitte helfen?",
+      "transliteration": "Papa, kannst du mir bitte helfen?",
+      "category": "Family Terms",
+      "generated_at": "2026-12-11T11:21:12.018710"
+    },
+    {
+      "english": "I love my little sister so much.",
+      "german": "Ich liebe meine kleine Schwester sehr.",
+      "transliteration": "Ich liebe meine kleine Schwester sehr.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-11T11:21:12.018712"
     }
   ],
-  "last_updated": "2026-12-11T03:07:45.480093"
+  "last_updated": "2026-12-11T11:21:12.018716"
 }
