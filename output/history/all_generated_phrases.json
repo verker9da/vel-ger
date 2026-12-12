@@ -7595,7 +7595,28 @@
       "transliteration": "Hol dir Inspiration, aber mach es zu deinem eige-nen.",
       "category": "Creativity",
       "generated_at": "2026-12-12T03:01:30.333397"
+    },
+    {
+      "english": "Thank you for being there for me.",
+      "german": "Danke, dass du für mich da bist.",
+      "transliteration": "Dan-ke, dass du für mich da bist.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-12T11:40:44.756669"
+    },
+    {
+      "english": "I really appreciate your patience with me.",
+      "german": "Ich schätze deine Geduld wirklich sehr.",
+      "transliteration": "Ich schät-ze dei-ne Ge-duld wirk-lich sehr.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-12T11:40:44.756684"
+    },
+    {
+      "english": "Thanks for taking the time to explain.",
+      "german": "Danke, dass du dir Zeit nimmst zu erklären.",
+      "transliteration": "Dan-ke, dass du dir Zeit nimmst zu er-klä-ren.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-12T11:40:44.756686"
     }
   ],
-  "last_updated": "2026-12-12T03:01:30.333398"
+  "last_updated": "2026-12-12T11:40:44.756687"
 }
