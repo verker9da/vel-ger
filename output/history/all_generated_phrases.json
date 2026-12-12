@@ -7616,7 +7616,28 @@
       "transliteration": "Dan-ke, dass du dir Zeit nimmst zu er-klä-ren.",
       "category": "Gratitude",
       "generated_at": "2026-12-12T11:40:44.756686"
+    },
+    {
+      "english": "I feel sick today, please help me.",
+      "german": "Mir ist heute schlecht, kannst du mir helfen?",
+      "transliteration": "Mir ist hoyte schlecht, kannst du mir heflfen?",
+      "category": "Health",
+      "generated_at": "2026-12-12T17:29:50.992010"
+    },
+    {
+      "english": "I need to see a doctor soon.",
+      "german": "Ich muss bald zum Arzt.",
+      "transliteration": "Ich muss bald zum Arzt.",
+      "category": "Health",
+      "generated_at": "2026-12-12T17:29:50.992021"
+    },
+    {
+      "english": "Where is the pharmacy near here?",
+      "german": "Wo ist hier die Apotheke?",
+      "transliteration": "Wo ist hier die Apo-the-ke?",
+      "category": "Health",
+      "generated_at": "2026-12-12T17:29:50.992023"
     }
   ],
-  "last_updated": "2026-12-12T11:40:44.756687"
+  "last_updated": "2026-12-12T17:29:50.992025"
 }
