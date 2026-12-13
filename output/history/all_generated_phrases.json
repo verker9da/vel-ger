@@ -7658,7 +7658,28 @@
       "transliteration": "Ich will dich, auch in normalen moment'n",
       "category": "Love",
       "generated_at": "2026-12-13T01:47:45.143820"
+    },
+    {
+      "english": "I’m really happy right now.",
+      "german": "Ich bin gerade wirklich glücklich.",
+      "transliteration": "Ik bin dschade wirklik glücklich",
+      "category": "Feelings",
+      "generated_at": "2026-12-13T09:25:36.873593"
+    },
+    {
+      "english": "I feel calm and safe today.",
+      "german": "Heute fühle ich mich ruhig und sicher.",
+      "transliteration": "Hojte fühle ich mich ruigh oond sicher",
+      "category": "Feelings",
+      "generated_at": "2026-12-13T09:25:36.873605"
+    },
+    {
+      "english": "I’m nervous before the meeting.",
+      "german": "Ich bin vor dem Termin nervös.",
+      "transliteration": "Ik bin voor dem Têrm-in nervös",
+      "category": "Feelings",
+      "generated_at": "2026-12-13T09:25:36.873606"
     }
   ],
-  "last_updated": "2026-12-13T01:47:45.143821"
+  "last_updated": "2026-12-13T09:25:36.873607"
 }
