@@ -7721,7 +7721,28 @@
       "transliteration": "Lass uns nach dem Mee-ting kurz ab-stim-men.",
       "category": "Work",
       "generated_at": "2026-12-14T01:33:45.805801"
+    },
+    {
+      "english": "Clouds are rolling in, it's getting gloomy.",
+      "german": "Die Wolken ziehen auf, es wird düster.",
+      "transliteration": "De Völken tziehen uf, es wird düster",
+      "category": "Weather",
+      "generated_at": "2026-12-14T09:49:24.869796"
+    },
+    {
+      "english": "The sun is out, enjoy the warmth.",
+      "german": "Die Sonne scheint, genieße die Wärme.",
+      "transliteration": "Di Zonn scheint, genieß di Wärme",
+      "category": "Weather",
+      "generated_at": "2026-12-14T09:49:24.869812"
+    },
+    {
+      "english": "It's freezing outside, stay warm indoors.",
+      "german": "Draußen ist es eiskalt, bleib drin.",
+      "transliteration": "Draußen ist es eis-kalt, bleib drin",
+      "category": "Weather",
+      "generated_at": "2026-12-14T09:49:24.869813"
     }
   ],
-  "last_updated": "2026-12-14T01:33:45.805802"
+  "last_updated": "2026-12-14T09:49:24.869815"
 }
