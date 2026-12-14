@@ -7700,7 +7700,28 @@
       "transliteration": "Deine Haarfarbe wirkt warm, wie orange.",
       "category": "Colors",
       "generated_at": "2026-12-13T16:46:53.804104"
+    },
+    {
+      "english": "Hi there, I’m here for my shift.",
+      "german": "Hallo, ich bin für meine Schicht hier.",
+      "transliteration": "Hah-loh, ikh bin für mei-ne Schicht hier.",
+      "category": "Work",
+      "generated_at": "2026-12-14T01:33:45.805787"
+    },
+    {
+      "english": "I’ll handle it, just give me a second.",
+      "german": "Ich kümmere mich darum, gib mir kurz Zeit.",
+      "transliteration": "Ik küm-mer mikh dar-um, gib mir kurz Zeit.",
+      "category": "Work",
+      "generated_at": "2026-12-14T01:33:45.805800"
+    },
+    {
+      "english": "Let’s sync up after the meeting.",
+      "german": "Lass uns nach dem Meeting kurz abstimmen.",
+      "transliteration": "Lass uns nach dem Mee-ting kurz ab-stim-men.",
+      "category": "Work",
+      "generated_at": "2026-12-14T01:33:45.805801"
     }
   ],
-  "last_updated": "2026-12-13T16:46:53.804105"
+  "last_updated": "2026-12-14T01:33:45.805802"
 }
