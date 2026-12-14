@@ -7742,7 +7742,28 @@
       "transliteration": "Draußen ist es eis-kalt, bleib drin",
       "category": "Weather",
       "generated_at": "2026-12-14T09:49:24.869813"
+    },
+    {
+      "english": "I need cash, from the ATM now.",
+      "german": "Ich brauche Bargeld, vom Automaten gleich.",
+      "transliteration": "Ikh brau-che Bargeld, vom Au-to-ma-ten gleich.",
+      "category": "Finance",
+      "generated_at": "2026-12-14T18:06:04.510408"
+    },
+    {
+      "english": "My card was declined, again today.",
+      "german": "Meine Karte wurde abgelehnt, schon wieder.",
+      "transliteration": "Mei-ne Kar-te wur-de ab-ge- lehnt, schon wie-der.",
+      "category": "Finance",
+      "generated_at": "2026-12-14T18:06:04.510419"
+    },
+    {
+      "english": "Please show me the latest transaction list.",
+      "german": "Bitte zeig mir die letzten Buchungen.",
+      "transliteration": "Bit-te zeig mir die letz-ten Bu-chun-gen.",
+      "category": "Finance",
+      "generated_at": "2026-12-14T18:06:04.510421"
     }
   ],
-  "last_updated": "2026-12-14T09:49:24.869815"
+  "last_updated": "2026-12-14T18:06:04.510423"
 }
