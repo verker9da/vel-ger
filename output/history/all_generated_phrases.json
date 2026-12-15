@@ -7805,7 +7805,28 @@
       "transliteration": "Veer ha ben drei tikets fer hoyte abend.",
       "category": "Numbers",
       "generated_at": "2026-12-15T15:55:45.787126"
+    },
+    {
+      "english": "Wishing you a warm Christmas, and peace.",
+      "german": "Ich wünsche dir ein warmes Weihnachtsfest, und Frieden.",
+      "transliteration": "Ikh wyunshe dir ein varm-ess weihnachtstfest, und freden",
+      "category": "Holidays",
+      "generated_at": "2026-12-15T22:27:52.986889"
+    },
+    {
+      "english": "Enjoy the holiday, I’m thinking of you.",
+      "german": "Genieß die Feiertage, ich denke an dich.",
+      "transliteration": "Ge-niss die fy-ertah-ge, ikh den-ke an dich",
+      "category": "Holidays",
+      "generated_at": "2026-12-15T22:27:52.986900"
+    },
+    {
+      "english": "Have a lovely Christmas day, and relax.",
+      "german": "Hab einen schönen Weihnachtstag, und entspann dich.",
+      "transliteration": "Hab ai-nen schö-nen weih-na-hhts-tag, und ent-spann dich",
+      "category": "Holidays",
+      "generated_at": "2026-12-15T22:27:52.986901"
     }
   ],
-  "last_updated": "2026-12-15T15:55:45.787128"
+  "last_updated": "2026-12-15T22:27:52.986903"
 }
