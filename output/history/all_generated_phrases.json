@@ -7763,7 +7763,28 @@
       "transliteration": "Bit-te zeig mir die letz-ten Bu-chun-gen.",
       "category": "Finance",
       "generated_at": "2026-12-14T18:06:04.510421"
+    },
+    {
+      "english": "Learn one word, use it today.",
+      "german": "Lern ein Wort, nutze es heute.",
+      "transliteration": "Lern ein Wort, nü-tse es hoi-te.",
+      "category": "Purpose",
+      "generated_at": "2026-12-15T07:19:02.021101"
+    },
+    {
+      "english": "Say it slowly, you’ll get it.",
+      "german": "Sprich langsam, dann klappt es.",
+      "transliteration": "Schprech lang-sam, dann klappt es.",
+      "category": "Purpose",
+      "generated_at": "2026-12-15T07:19:02.021117"
+    },
+    {
+      "english": "Ask, then listen, without rushing.",
+      "german": "Frag erst, dann hör zu, ohne Eile.",
+      "transliteration": "Frag erst, dann hör tsoo, oh-neh Ai-le.",
+      "category": "Purpose",
+      "generated_at": "2026-12-15T07:19:02.021119"
     }
   ],
-  "last_updated": "2026-12-14T18:06:04.510423"
+  "last_updated": "2026-12-15T07:19:02.021121"
 }
