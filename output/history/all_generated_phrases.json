@@ -7784,7 +7784,28 @@
       "transliteration": "Frag erst, dann hör tsoo, oh-neh Ai-le.",
       "category": "Purpose",
       "generated_at": "2026-12-15T07:19:02.021119"
+    },
+    {
+      "english": "I need one more pen, please.",
+      "german": "Ich brauche noch einen Stift, bitte.",
+      "transliteration": "Ikh bruhkhe noh ein-en shtift, bitte.",
+      "category": "Numbers",
+      "generated_at": "2026-12-15T15:55:45.787109"
+    },
+    {
+      "english": "Can I get two waters, please?",
+      "german": "Kann ich zwei Wasser bekommen, bitte?",
+      "transliteration": "Kan ikh tsvay vasser bekomen, bitte?",
+      "category": "Numbers",
+      "generated_at": "2026-12-15T15:55:45.787125"
+    },
+    {
+      "english": "We have three tickets for tonight.",
+      "german": "Wir haben drei Tickets für heute Abend.",
+      "transliteration": "Veer ha ben drei tikets fer hoyte abend.",
+      "category": "Numbers",
+      "generated_at": "2026-12-15T15:55:45.787126"
     }
   ],
-  "last_updated": "2026-12-15T07:19:02.021121"
+  "last_updated": "2026-12-15T15:55:45.787128"
 }
