@@ -7847,7 +7847,28 @@
       "transliteration": "Mein Rücken macht heute richtig Probleme.",
       "category": "Body Parts",
       "generated_at": "2026-12-16T04:40:42.106822"
+    },
+    {
+      "english": "I forgive, and I stop revisiting it.",
+      "german": "Ich verzeihe, und ich gehe weiter.",
+      "transliteration": "Ikh fer-zi-he, und ikh geh-e vay-ter",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T09:42:08.104955"
+    },
+    {
+      "english": "I breathe, then I soften my anger.",
+      "german": "Ich atme ein, dann werde ich milder.",
+      "transliteration": "Ikh at-me in, dann vay-de ikh mil-der",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T09:42:08.104969"
+    },
+    {
+      "english": "I choose calm, even if it stings.",
+      "german": "Ich wähle Ruhe, auch wenn es wehtut.",
+      "transliteration": "Ikh vää-le roo-he, auch wenn es vayt-ut",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T09:42:08.104971"
     }
   ],
-  "last_updated": "2026-12-16T04:40:42.106825"
+  "last_updated": "2026-12-16T09:42:08.104973"
 }
