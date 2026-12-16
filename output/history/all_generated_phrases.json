@@ -7889,7 +7889,28 @@
       "transliteration": "Neh-men Sie bit-te die ers-te Rechts-ab-bie-gung.",
       "category": "Directions",
       "generated_at": "2026-12-16T13:48:39.543528"
+    },
+    {
+      "english": "Could you help me, please?",
+      "german": "Könnten Sie mir bitte helfen?",
+      "transliteration": "Koennten Sie mir bitte helfen?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-16T19:47:10.255246"
+    },
+    {
+      "english": "What time does it start, exactly?",
+      "german": "Um wie viel Uhr fängt es an?",
+      "transliteration": "Um wie viel Uhr faengt es an?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-16T19:47:10.255257"
+    },
+    {
+      "english": "I need a ticket for Berlin.",
+      "german": "Ich brauche eine Fahrkarte nach Berlin.",
+      "transliteration": "Ich brauche eine Fahrkarte nach Berlin.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-16T19:47:10.255259"
     }
   ],
-  "last_updated": "2026-12-16T13:48:39.543530"
+  "last_updated": "2026-12-16T19:47:10.255262"
 }
