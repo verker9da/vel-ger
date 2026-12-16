@@ -7868,7 +7868,28 @@
       "transliteration": "Ikh vää-le roo-he, auch wenn es vayt-ut",
       "category": "Forgiveness",
       "generated_at": "2026-12-16T09:42:08.104971"
+    },
+    {
+      "english": "Turn left at the next corner.",
+      "german": "Biegen Sie an der nächsten Ecke links ab.",
+      "transliteration": "Bie- gen Sie an der nächs-ten E-cke links ab.",
+      "category": "Directions",
+      "generated_at": "2026-12-16T13:48:39.543515"
+    },
+    {
+      "english": "Go straight for two blocks.",
+      "german": "Gehen Sie zwei Blocks geradeaus.",
+      "transliteration": "Ge-hen Sie zwei Blocks ge-ra-deaus.",
+      "category": "Directions",
+      "generated_at": "2026-12-16T13:48:39.543526"
+    },
+    {
+      "english": "Take the first right, please.",
+      "german": "Nehmen Sie bitte die erste Rechtsabbiegung.",
+      "transliteration": "Neh-men Sie bit-te die ers-te Rechts-ab-bie-gung.",
+      "category": "Directions",
+      "generated_at": "2026-12-16T13:48:39.543528"
     }
   ],
-  "last_updated": "2026-12-16T09:42:08.104973"
+  "last_updated": "2026-12-16T13:48:39.543530"
 }
