@@ -7826,7 +7826,28 @@
       "transliteration": "Hab ai-nen schö-nen weih-na-hhts-tag, und ent-spann dich",
       "category": "Holidays",
       "generated_at": "2026-12-15T22:27:52.986901"
+    },
+    {
+      "english": "Ouch, my head hurts so much.",
+      "german": "Au, mein Kopf tut so weh.",
+      "transliteration": "Au, mein Kopf tut so weh.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-16T04:40:42.106805"
+    },
+    {
+      "english": "I feel pain in my neck.",
+      "german": "Ich spüre Schmerzen im Nacken.",
+      "transliteration": "Ich spüre Schmerzen im Nacken.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-16T04:40:42.106821"
+    },
+    {
+      "english": "My back is killing me today.",
+      "german": "Mein Rücken macht heute richtig Probleme.",
+      "transliteration": "Mein Rücken macht heute richtig Probleme.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-16T04:40:42.106822"
     }
   ],
-  "last_updated": "2026-12-15T22:27:52.986903"
+  "last_updated": "2026-12-16T04:40:42.106825"
 }
