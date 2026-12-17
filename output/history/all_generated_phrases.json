@@ -7952,7 +7952,28 @@
       "transliteration": "Es ist schon nach neun, echt krass.",
       "category": "Time",
       "generated_at": "2026-12-17T09:00:05.308671"
+    },
+    {
+      "english": "Breathe in, loosen your shoulders, keep moving.",
+      "german": "Atme ein, lass die Schultern los, geh weiter.",
+      "transliteration": "Atme ein, lass die schultern los, geh weiter",
+      "category": "Strength",
+      "generated_at": "2026-12-17T16:16:15.670258"
+    },
+    {
+      "english": "Even on bad days, show up anyway.",
+      "german": "Auch an schlechten Tagen, komm einfach.",
+      "transliteration": "Auch an schlechten tagen, komm einfach",
+      "category": "Strength",
+      "generated_at": "2026-12-17T16:16:15.670274"
+    },
+    {
+      "english": "Make it through this moment, nothing more.",
+      "german": "Durch diesen Moment kommen, nicht mehr.",
+      "transliteration": "Durch diesen moment kommen, nicht mehr",
+      "category": "Strength",
+      "generated_at": "2026-12-17T16:16:15.670276"
     }
   ],
-  "last_updated": "2026-12-17T09:00:05.308674"
+  "last_updated": "2026-12-17T16:16:15.670278"
 }
