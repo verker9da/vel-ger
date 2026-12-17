@@ -7910,7 +7910,28 @@
       "transliteration": "Ich brauche eine Fahrkarte nach Berlin.",
       "category": "Common Expressions",
       "generated_at": "2026-12-16T19:47:10.255259"
+    },
+    {
+      "english": "I’m heading to practice now, team.",
+      "german": "Ich gehe jetzt zum Training, Team.",
+      "transliteration": "Ich gehe jetzt zum Training, Team.",
+      "category": "Sports",
+      "generated_at": "2026-12-17T02:01:33.474621"
+    },
+    {
+      "english": "Do you want to join my run?",
+      "german": "Willst du mit mir laufen gehen?",
+      "transliteration": "Vilst du mit mir laufen gehen?",
+      "category": "Sports",
+      "generated_at": "2026-12-17T02:01:33.474652"
+    },
+    {
+      "english": "My legs feel heavy today, sorry.",
+      "german": "Meine Beine sind heute schwer, sorry.",
+      "transliteration": "Meine Beine sind heute schwer, sorry.",
+      "category": "Sports",
+      "generated_at": "2026-12-17T02:01:33.474654"
     }
   ],
-  "last_updated": "2026-12-16T19:47:10.255262"
+  "last_updated": "2026-12-17T02:01:33.474656"
 }
