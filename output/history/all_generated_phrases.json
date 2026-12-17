@@ -7931,7 +7931,28 @@
       "transliteration": "Meine Beine sind heute schwer, sorry.",
       "category": "Sports",
       "generated_at": "2026-12-17T02:01:33.474654"
+    },
+    {
+      "english": "What time does the meeting start?",
+      "german": "Wann fängt das Meeting an?",
+      "transliteration": "Wann fangt das Mee-ting an?",
+      "category": "Time",
+      "generated_at": "2026-12-17T09:00:05.308657"
+    },
+    {
+      "english": "I think it’s around seven.",
+      "german": "Ich glaube, es ist ungefähr sieben Uhr.",
+      "transliteration": "Ich glaube, es ist ungefähr sie-bən Uhr.",
+      "category": "Time",
+      "generated_at": "2026-12-17T09:00:05.308669"
+    },
+    {
+      "english": "It’s already past nine, wow.",
+      "german": "Es ist schon nach neun, echt krass.",
+      "transliteration": "Es ist schon nach neun, echt krass.",
+      "category": "Time",
+      "generated_at": "2026-12-17T09:00:05.308671"
     }
   ],
-  "last_updated": "2026-12-17T02:01:33.474656"
+  "last_updated": "2026-12-17T09:00:05.308674"
 }
