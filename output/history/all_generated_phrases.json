@@ -7994,7 +7994,28 @@
       "transliteration": "Shtopp, bevor du reagierst, wähle Wort-eh.",
       "category": "Wisdom",
       "generated_at": "2026-12-18T01:10:01.306281"
+    },
+    {
+      "english": "What a beautiful market, today is great.",
+      "german": "Was für ein schöner Markt, heute ist toll.",
+      "transliteration": "WAS für ein SCHÖNER Markt, HOO-te ist TOLL.",
+      "category": "Culture",
+      "generated_at": "2026-12-18T08:57:32.949388"
+    },
+    {
+      "english": "Could you recommend a local museum?",
+      "german": "Kannst du mir ein lokales Museum empfehlen?",
+      "transliteration": "KANnst du miR ein LO-kales MUH-zee-um emp-feh-len?",
+      "category": "Culture",
+      "generated_at": "2026-12-18T08:57:32.949401"
+    },
+    {
+      "english": "Is there a festival on this weekend?",
+      "german": "Gibt es dieses Wochenende ein Fest?",
+      "transliteration": "GIBT es DIS-es WOCHeNEN-de ein FEST?",
+      "category": "Culture",
+      "generated_at": "2026-12-18T08:57:32.949403"
     }
   ],
-  "last_updated": "2026-12-18T01:10:01.306284"
+  "last_updated": "2026-12-18T08:57:32.949405"
 }
