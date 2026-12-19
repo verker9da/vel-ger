@@ -8057,7 +8057,28 @@
       "transliteration": "Due schaffst das, ein moment nach dem anderen",
       "category": "Courage",
       "generated_at": "2026-12-19T01:00:09.285282"
+    },
+    {
+      "english": "That horse looks calm and healthy.",
+      "german": "Dieses Pferd wirkt ruhig und gesund.",
+      "transliteration": "Diz-es Pferd wirkt ruh-ig und ge-sund.",
+      "category": "Animals",
+      "generated_at": "2026-12-19T08:45:21.997500"
+    },
+    {
+      "english": "Our rabbit is hiding behind the couch.",
+      "german": "Unser Kaninchen versteckt sich hinter dem Sofa.",
+      "transliteration": "Un-ser Ka-nin-chen versteckt sich hin-ter dem So-fa.",
+      "category": "Animals",
+      "generated_at": "2026-12-19T08:45:21.997513"
+    },
+    {
+      "english": "The fish is swimming near the rocks.",
+      "german": "Der Fisch schwimmt nahe bei den Steinen.",
+      "transliteration": "Der Fisch schwiimt na-he bei den Shi-nən.",
+      "category": "Animals",
+      "generated_at": "2026-12-19T08:45:21.997516"
     }
   ],
-  "last_updated": "2026-12-19T01:00:09.285284"
+  "last_updated": "2026-12-19T08:45:21.997518"
 }
