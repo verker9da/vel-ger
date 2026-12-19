@@ -8078,7 +8078,28 @@
       "transliteration": "Der Fisch schwiimt na-he bei den Shi-nən.",
       "category": "Animals",
       "generated_at": "2026-12-19T08:45:21.997516"
+    },
+    {
+      "english": "Make room for others, gently now.",
+      "german": "Mach Platz für andere, ganz sanft.",
+      "transliteration": "Mahs Platz für and-ere, ganz sanft.",
+      "category": "Kindness",
+      "generated_at": "2026-12-19T15:21:50.067292"
+    },
+    {
+      "english": "You go first, I’ll keep up.",
+      "german": "Du gehst vor, ich komme nach.",
+      "transliteration": "Du gehst vór, ich kom-me nach.",
+      "category": "Kindness",
+      "generated_at": "2026-12-19T15:21:50.067307"
+    },
+    {
+      "english": "Here, let me carry that for you.",
+      "german": "Hier, ich trage das für dich.",
+      "transliteration": "Hieer, ich trage das für dich.",
+      "category": "Kindness",
+      "generated_at": "2026-12-19T15:21:50.067309"
     }
   ],
-  "last_updated": "2026-12-19T08:45:21.997518"
+  "last_updated": "2026-12-19T15:21:50.067311"
 }
