@@ -8099,7 +8099,28 @@
       "transliteration": "Hieer, ich trage das für dich.",
       "category": "Kindness",
       "generated_at": "2026-12-19T15:21:50.067309"
+    },
+    {
+      "english": "I mess up, then I try again.",
+      "german": "Ich mache Fehler, dann versuche ich es wieder.",
+      "transliteration": "Ih mache Feh-lər, dann fersu-che ich es vih-der.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-20T00:22:29.618926"
+    },
+    {
+      "english": "Keep going, even if it’s not pretty.",
+      "german": "Mach weiter, auch wenn’s nicht schön ist.",
+      "transliteration": "Mach fei-der, auch wenns nicht schön ist.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-20T00:22:29.618942"
+    },
+    {
+      "english": "Small progress counts, no matter what.",
+      "german": "Kleine Fortschritte zählen, egal was passiert.",
+      "transliteration": "Klii-neh Fortschrittse zäh-len, egel was paas-siert.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-20T00:22:29.618943"
     }
   ],
-  "last_updated": "2026-12-19T15:21:50.067311"
+  "last_updated": "2026-12-20T00:22:29.618945"
 }
