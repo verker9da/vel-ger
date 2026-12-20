@@ -8141,7 +8141,28 @@
       "transliteration": "Zakh’s, auch wenn s nicht per-fekt ist.",
       "category": "Success",
       "generated_at": "2026-12-20T08:49:09.283496"
+    },
+    {
+      "english": "Good morning, I need a ticket, please.",
+      "german": "Guten Morgen, ich brauche bitte eine Fahrkarte.",
+      "transliteration": "Guten Morgen, ich brauche bitte eine Fahrkarte.",
+      "category": "Travel",
+      "generated_at": "2026-12-20T15:32:19.546351"
+    },
+    {
+      "english": "How much is a day pass here?",
+      "german": "Was kostet hier ein Tagesticket?",
+      "transliteration": "Was kostet hier ein Tagesticket?",
+      "category": "Travel",
+      "generated_at": "2026-12-20T15:32:19.546361"
+    },
+    {
+      "english": "Where can I buy tickets nearby?",
+      "german": "Wo kann ich hier Tickets kaufen?",
+      "transliteration": "Wo kann ich hier Tickets kaufen?",
+      "category": "Travel",
+      "generated_at": "2026-12-20T15:32:19.546363"
     }
   ],
-  "last_updated": "2026-12-20T08:49:09.283498"
+  "last_updated": "2026-12-20T15:32:19.546365"
 }
