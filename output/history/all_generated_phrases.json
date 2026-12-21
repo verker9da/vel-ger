@@ -8183,7 +8183,28 @@
       "transliteration": "Kann ikh mit KAR-te zah-len",
       "category": "Basic Phrases",
       "generated_at": "2026-12-21T00:53:13.826239"
+    },
+    {
+      "english": "Hi there, nice to see you today.",
+      "german": "Hi, schön, dass du da bist.",
+      "transliteration": "Hi, schohn, dass du da bist.",
+      "category": "Greetings",
+      "generated_at": "2026-12-21T09:50:51.025121"
+    },
+    {
+      "english": "Good morning, how are you?",
+      "german": "Guten Morgen, wie geht’s dir?",
+      "transliteration": "Guten Morgen, wie gehts dir?",
+      "category": "Greetings",
+      "generated_at": "2026-12-21T09:50:51.025132"
+    },
+    {
+      "english": "Good afternoon, hope you’re well.",
+      "german": "Guten Tag, ich hoffe, dir geht’s gut.",
+      "transliteration": "Guten Tag, ich hoffe, dir gehts gut.",
+      "category": "Greetings",
+      "generated_at": "2026-12-21T09:50:51.025133"
     }
   ],
-  "last_updated": "2026-12-21T00:53:13.826241"
+  "last_updated": "2026-12-21T09:50:51.025135"
 }
