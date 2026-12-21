@@ -8204,7 +8204,28 @@
       "transliteration": "Guten Tag, ich hoffe, dir gehts gut.",
       "category": "Greetings",
       "generated_at": "2026-12-21T09:50:51.025133"
+    },
+    {
+      "english": "My grandma tells the best stories, always.",
+      "german": "Meine Oma erzählt immer die besten Geschichten.",
+      "transliteration": "Miae Oma erzaehlt immer die besten Geschichten.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-21T19:40:39.933315"
+    },
+    {
+      "english": "I miss my grandpa, he's gone.",
+      "german": "Ich vermisse meinen Opa, er ist weg.",
+      "transliteration": "Ich vermisse meinen Opa, er ist weg.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-21T19:40:39.933328"
+    },
+    {
+      "english": "My older brother teases me, gently.",
+      "german": "Mein älterer Bruder neckt mich, ganz lieb.",
+      "transliteration": "Mein aelterer Bruder neckt mich, ganz lieb.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-21T19:40:39.933330"
     }
   ],
-  "last_updated": "2026-12-21T09:50:51.025135"
+  "last_updated": "2026-12-21T19:40:39.933333"
 }
