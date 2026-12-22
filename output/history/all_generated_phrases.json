@@ -8246,7 +8246,28 @@
       "transliteration": "Lass uns DROO-sen SHpaht-see-ren geh-en",
       "category": "Nature",
       "generated_at": "2026-12-22T02:59:44.311664"
+    },
+    {
+      "english": "Please help, I need urgent assistance.",
+      "german": "Bitte helfen Sie, ich brauche dringend Hilfe.",
+      "transliteration": "BIT-te HIL-fen Zi, ikh BRAU-che DRING-ent HIL-fe",
+      "category": "Emergency",
+      "generated_at": "2026-12-22T09:39:57.687258"
+    },
+    {
+      "english": "Call an ambulance, someone is hurt.",
+      "german": "Rufen Sie einen Krankenwagen, jemand ist verletzt.",
+      "transliteration": "RU-fen Zi ei-nen Kran-ken-wa-gen, JE-mand ist VER-letzt",
+      "category": "Emergency",
+      "generated_at": "2026-12-22T09:39:57.687269"
+    },
+    {
+      "english": "I think someone is having a seizure.",
+      "german": "Ich glaube, jemand hat einen Anfall.",
+      "transliteration": "Ikh GLAU-be, JE-mand hat ei-nen AN-fall",
+      "category": "Emergency",
+      "generated_at": "2026-12-22T09:39:57.687271"
     }
   ],
-  "last_updated": "2026-12-22T02:59:44.311666"
+  "last_updated": "2026-12-22T09:39:57.687273"
 }
