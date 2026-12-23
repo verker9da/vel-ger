@@ -8330,7 +8330,28 @@
       "transliteration": "Ich HUSTE sehr VIEL, es macht mich FER-tig",
       "category": "Health",
       "generated_at": "2026-12-23T09:17:36.354477"
+    },
+    {
+      "english": "Where are the new arrivals today?",
+      "german": "Wo sind die neuen Ankünfte heute?",
+      "transliteration": "Wo sind die neu-en an-künf-te heu-te?",
+      "category": "Shopping",
+      "generated_at": "2026-12-23T17:07:51.126367"
+    },
+    {
+      "english": "Do you have these in my size?",
+      "german": "Haben Sie das in meiner Größe?",
+      "transliteration": "Ha-ben sie das in mei-ner grö-ße?",
+      "category": "Shopping",
+      "generated_at": "2026-12-23T17:07:51.126381"
+    },
+    {
+      "english": "I’m looking for a gift for her.",
+      "german": "Ich suche ein Geschenk für sie.",
+      "transliteration": "Ich su-che ein ge-schenk für sie.",
+      "category": "Shopping",
+      "generated_at": "2026-12-23T17:07:51.126383"
     }
   ],
-  "last_updated": "2026-12-23T09:17:36.354479"
+  "last_updated": "2026-12-23T17:07:51.126384"
 }
