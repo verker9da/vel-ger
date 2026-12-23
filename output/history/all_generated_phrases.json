@@ -8288,7 +8288,28 @@
       "transliteration": "Du brauchst nicht per-fekt, nur be-stän-dig.",
       "category": "Inspiration",
       "generated_at": "2026-12-22T17:24:24.330580"
+    },
+    {
+      "english": "My headphones won't pair with my phone.",
+      "german": "Meine Kopfhörer koppeln nicht mit dem Handy.",
+      "transliteration": "Mein-e Kopfhörer koppeln nicht mit dem Handy.",
+      "category": "Technology",
+      "generated_at": "2026-12-23T01:56:24.997085"
+    },
+    {
+      "english": "The screen brightness keeps going up and down.",
+      "german": "Die Helligkeit vom Bildschirm schwankt ständig.",
+      "transliteration": "Di-e Hel-lihk-eit vom BiLd-schirm schwankt stän-dig.",
+      "category": "Technology",
+      "generated_at": "2026-12-23T01:56:24.997101"
+    },
+    {
+      "english": "I can't log in, it keeps saying error.",
+      "german": "Ich kann mich nicht anmelden, ständig Fehler.",
+      "transliteration": "Ich kann mich nicht an-mel-den, stän-dig Feh-ler.",
+      "category": "Technology",
+      "generated_at": "2026-12-23T01:56:24.997103"
     }
   ],
-  "last_updated": "2026-12-22T17:24:24.330582"
+  "last_updated": "2026-12-23T01:56:24.997105"
 }
