@@ -8309,7 +8309,28 @@
       "transliteration": "Ich kann mich nicht an-mel-den, stän-dig Feh-ler.",
       "category": "Technology",
       "generated_at": "2026-12-23T01:56:24.997103"
+    },
+    {
+      "english": "I have a headache, it won't stop.",
+      "german": "Ich habe Kopfschmerzen, sie hören nicht auf.",
+      "transliteration": "Ich HAH-be KOHPF-shmer-tsen, zie hören NICHT AUF",
+      "category": "Health",
+      "generated_at": "2026-12-23T09:17:36.354464"
+    },
+    {
+      "english": "My throat hurts, I can barely swallow.",
+      "german": "Mein Hals tut weh, ich kann kaum schlucken.",
+      "transliteration": "Mein HAHLS tut VEH, ich kann KAUM SHLUK-ken",
+      "category": "Health",
+      "generated_at": "2026-12-23T09:17:36.354475"
+    },
+    {
+      "english": "I’m coughing a lot, it’s exhausting.",
+      "german": "Ich huste sehr viel, es macht mich fertig.",
+      "transliteration": "Ich HUSTE sehr VIEL, es macht mich FER-tig",
+      "category": "Health",
+      "generated_at": "2026-12-23T09:17:36.354477"
     }
   ],
-  "last_updated": "2026-12-23T01:56:24.997105"
+  "last_updated": "2026-12-23T09:17:36.354479"
 }
