@@ -8372,7 +8372,28 @@
       "transliteration": "Hoyte fühle ikh mich einsam, obwoh ich zouhaze bin",
       "category": "Feelings",
       "generated_at": "2026-12-24T02:10:23.910361"
+    },
+    {
+      "english": "Thanks for your help, I really needed it.",
+      "german": "Danke für deine Hilfe, ich brauchte sie wirklich.",
+      "transliteration": "Dan-ke für dei-ne hi-lfe, ich brauch-te sih wirk-lich",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T09:35:31.339388"
+    },
+    {
+      "english": "I’m thankful you noticed my mistake.",
+      "german": "Danke, dass du meinen Fehler bemerkt hast.",
+      "transliteration": "Dan-ke, dass du mei-nen feh-ler be-merkt hast",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T09:35:31.339400"
+    },
+    {
+      "english": "Thank you for taking the pressure off.",
+      "german": "Danke, dass du den Druck von mir genommen hast.",
+      "transliteration": "Dan-ke, dass du den druck fon mir ge-nom-men hast",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T09:35:31.339401"
     }
   ],
-  "last_updated": "2026-12-24T02:10:23.910363"
+  "last_updated": "2026-12-24T09:35:31.339403"
 }
