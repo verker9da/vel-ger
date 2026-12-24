@@ -8351,7 +8351,28 @@
       "transliteration": "Ich su-che ein ge-schenk für sie.",
       "category": "Shopping",
       "generated_at": "2026-12-23T17:07:51.126383"
+    },
+    {
+      "english": "I feel excited about tonight, really.",
+      "german": "Ich bin richtig aufgeregt wegen heute Abend.",
+      "transliteration": "Ikh bin rihhtig aufgeregt wegen heute abend",
+      "category": "Feelings",
+      "generated_at": "2026-12-24T02:10:23.910342"
+    },
+    {
+      "english": "I’m a bit anxious before dinner.",
+      "german": "Ich bin ein bisschen nervös vor dem Essen.",
+      "transliteration": "Ikh bin ein bisschen nervös vor dem essen",
+      "category": "Feelings",
+      "generated_at": "2026-12-24T02:10:23.910359"
+    },
+    {
+      "english": "I feel lonely today, even at home.",
+      "german": "Heute fühle ich mich einsam, obwohl ich zuhause bin.",
+      "transliteration": "Hoyte fühle ikh mich einsam, obwoh ich zouhaze bin",
+      "category": "Feelings",
+      "generated_at": "2026-12-24T02:10:23.910361"
     }
   ],
-  "last_updated": "2026-12-23T17:07:51.126384"
+  "last_updated": "2026-12-24T02:10:23.910363"
 }
