@@ -8435,7 +8435,28 @@
       "transliteration": "Nehmen Sie die zweite linke Abzweigung nach der Bank.",
       "category": "Directions",
       "generated_at": "2026-12-25T02:04:36.978582"
+    },
+    {
+      "english": "Do one thing well, then move on.",
+      "german": "Mach eine Sache gut, dann weiter.",
+      "transliteration": "Mahh eine Sah-che good, dann veh-ter.",
+      "category": "Growth",
+      "generated_at": "2026-12-25T09:38:33.680195"
+    },
+    {
+      "english": "I learn from feedback, not fear.",
+      "german": "Ich lerne aus Feedback, nicht aus Angst.",
+      "transliteration": "Ik lern-eh aus FEE-dbak, nischt aus Angst.",
+      "category": "Growth",
+      "generated_at": "2026-12-25T09:38:33.680206"
+    },
+    {
+      "english": "I pause, breathe, and restart calmly.",
+      "german": "Ich halte kurz an, atme, und starte ruhig.",
+      "transliteration": "Ik hal-te kurts an, at-meh, und star-te roog-ig.",
+      "category": "Growth",
+      "generated_at": "2026-12-25T09:38:33.680207"
     }
   ],
-  "last_updated": "2026-12-25T02:04:36.978584"
+  "last_updated": "2026-12-25T09:38:33.680209"
 }
