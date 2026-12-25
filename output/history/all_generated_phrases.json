@@ -8414,7 +8414,28 @@
       "transliteration": "Dein Lächeln macht alles leichter",
       "category": "Friendship",
       "generated_at": "2026-12-24T17:00:38.212435"
+    },
+    {
+      "english": "At the next intersection, turn right.",
+      "german": "Biegen Sie an der nächsten Kreuzung rechts ab.",
+      "transliteration": "Biegen Sie an der nähsten Kreuzung rechts ab.",
+      "category": "Directions",
+      "generated_at": "2026-12-25T02:04:36.978564"
+    },
+    {
+      "english": "Follow the main road, then stop.",
+      "german": "Folgen Sie der Hauptstraße, dann halten Sie an.",
+      "transliteration": "Folgen Sie der Hauptstraße, dann halten Sie an.",
+      "category": "Directions",
+      "generated_at": "2026-12-25T02:04:36.978580"
+    },
+    {
+      "english": "Take the second left after the bank.",
+      "german": "Nehmen Sie die zweite linke Abzweigung nach der Bank.",
+      "transliteration": "Nehmen Sie die zweite linke Abzweigung nach der Bank.",
+      "category": "Directions",
+      "generated_at": "2026-12-25T02:04:36.978582"
     }
   ],
-  "last_updated": "2026-12-24T17:00:38.212436"
+  "last_updated": "2026-12-25T02:04:36.978584"
 }
