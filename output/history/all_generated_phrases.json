@@ -8456,7 +8456,28 @@
       "transliteration": "Ik hal-te kurts an, at-meh, und star-te roog-ig.",
       "category": "Growth",
       "generated_at": "2026-12-25T09:38:33.680207"
+    },
+    {
+      "english": "My shoulder is really sore, today.",
+      "german": "Mein Schulter tut heute richtig weh.",
+      "transliteration": "Mine Schult-er tut hoh-day rihtih weh.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-25T17:01:31.765613"
+    },
+    {
+      "english": "Ooh, my knee feels stiff.",
+      "german": "Mein Knie ist ganz steif, ooh.",
+      "transliteration": "Mine Knie ist ganz shtayf, oo.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-25T17:01:31.765626"
+    },
+    {
+      "english": "My ankle hurts when I walk.",
+      "german": "Mein Knöchel tut weh, beim Gehen.",
+      "transliteration": "Mine Knö-khel tut vay, beim Geh-en.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-25T17:01:31.765628"
     }
   ],
-  "last_updated": "2026-12-25T09:38:33.680209"
+  "last_updated": "2026-12-25T17:01:31.765629"
 }
