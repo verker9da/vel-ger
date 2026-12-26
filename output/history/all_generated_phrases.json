@@ -8519,7 +8519,28 @@
       "transliteration": "Danke, ich hab die In-fo be-kom-men",
       "category": "Work",
       "generated_at": "2026-12-26T09:11:57.267076"
+    },
+    {
+      "english": "My room feels calm in purple.",
+      "german": "Mein Zimmer fühlt sich ruhig mit Lila an.",
+      "transliteration": "Main tsimmer fühlt sich ruhig mit lee-la an",
+      "category": "Colors",
+      "generated_at": "2026-12-26T16:00:46.977651"
+    },
+    {
+      "english": "Her dress is a soft beige today.",
+      "german": "Ihr Kleid ist heute ein sanftes Beige.",
+      "transliteration": "Ihr kleid ist hoyte ein sanftes beige",
+      "category": "Colors",
+      "generated_at": "2026-12-26T16:00:46.977664"
+    },
+    {
+      "english": "Those curtains look dark gray and cozy.",
+      "german": "Diese Vorhänge wirken dunkelgrau und gemütlich.",
+      "transliteration": "Diese vorhänge wirken dunklegrau und gemütlich",
+      "category": "Colors",
+      "generated_at": "2026-12-26T16:00:46.977666"
     }
   ],
-  "last_updated": "2026-12-26T09:11:57.267079"
+  "last_updated": "2026-12-26T16:00:46.977667"
 }
