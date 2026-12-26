@@ -8477,7 +8477,28 @@
       "transliteration": "Mine Knö-khel tut vay, beim Geh-en.",
       "category": "Body Parts",
       "generated_at": "2026-12-25T17:01:31.765628"
+    },
+    {
+      "english": "Inhale, feel the air arrive gently.",
+      "german": "Atme ein, spür die Luft sanft.",
+      "transliteration": "At-me in, spür die Luft sanft.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-26T01:59:25.137046"
+    },
+    {
+      "english": "Exhale slowly, let your grip loosen.",
+      "german": "Atme aus, lass die Spannung los.",
+      "transliteration": "At-me aus, lass die Span-nung los.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-26T01:59:25.137059"
+    },
+    {
+      "english": "Turn inward, notice what feels true.",
+      "german": "Wende dich nach innen, spür es genau.",
+      "transliteration": "Wen-de dich nach in-nen, spür es ge-nau.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-26T01:59:25.137060"
     }
   ],
-  "last_updated": "2026-12-25T17:01:31.765629"
+  "last_updated": "2026-12-26T01:59:25.137064"
 }
