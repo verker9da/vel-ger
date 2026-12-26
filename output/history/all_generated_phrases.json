@@ -8498,7 +8498,28 @@
       "transliteration": "Wen-de dich nach in-nen, spür es ge-nau.",
       "category": "Mindfulness",
       "generated_at": "2026-12-26T01:59:25.137060"
+    },
+    {
+      "english": "I’ll take care of this task now.",
+      "german": "Ich kümmer mich jetzt darum.",
+      "transliteration": "Ik küm- mer misch jetz-darum",
+      "category": "Work",
+      "generated_at": "2026-12-26T09:11:57.267052"
+    },
+    {
+      "english": "Could you review these documents quickly?",
+      "german": "Kannst du diese Dokumente kurz prüfen?",
+      "transliteration": "Kannst du diese Dokumente kurz prüfen",
+      "category": "Work",
+      "generated_at": "2026-12-26T09:11:57.267073"
+    },
+    {
+      "english": "Thanks, I got the update.",
+      "german": "Danke, ich hab die Info bekommen.",
+      "transliteration": "Danke, ich hab die In-fo be-kom-men",
+      "category": "Work",
+      "generated_at": "2026-12-26T09:11:57.267076"
     }
   ],
-  "last_updated": "2026-12-26T01:59:25.137064"
+  "last_updated": "2026-12-26T09:11:57.267079"
 }
