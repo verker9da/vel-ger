@@ -8582,7 +8582,28 @@
       "transliteration": "Eh-gal vas kommt, ikh väh-le dich",
       "category": "Love",
       "generated_at": "2026-12-27T09:35:09.449223"
+    },
+    {
+      "english": "I’m warming up before training starts.",
+      "german": "Ich wärme mich auf, bevor das Training startet.",
+      "transliteration": "Ich weirme mich auf, bevor das Training startet.",
+      "category": "Sports",
+      "generated_at": "2026-12-27T16:48:01.845544"
+    },
+    {
+      "english": "Watch me score this time, please.",
+      "german": "Schau mir zu, wie ich diesmal treffe.",
+      "transliteration": "Schau mir zu, wie ich diesmal treffe.",
+      "category": "Sports",
+      "generated_at": "2026-12-27T16:48:01.845555"
+    },
+    {
+      "english": "Where’s your gym bag, by the way?",
+      "german": "Wo ist deine Sporttasche, übrigens?",
+      "transliteration": "Wo ist deine Sporttasche, übrigens?",
+      "category": "Sports",
+      "generated_at": "2026-12-27T16:48:01.845556"
     }
   ],
-  "last_updated": "2026-12-27T09:35:09.449225"
+  "last_updated": "2026-12-27T16:48:01.845558"
 }
