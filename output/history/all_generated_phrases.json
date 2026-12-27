@@ -8540,7 +8540,28 @@
       "transliteration": "Diese vorhänge wirken dunklegrau und gemütlich",
       "category": "Colors",
       "generated_at": "2026-12-26T16:00:46.977666"
+    },
+    {
+      "english": "Foggy conditions, drive carefully tonight.",
+      "german": "Dichter Nebel, fahr heute Abend vorsichtig.",
+      "transliteration": "Dich ter Nebel, fahr hoyte Abend vorsicht igh.",
+      "category": "Weather",
+      "generated_at": "2026-12-27T01:09:51.587727"
+    },
+    {
+      "english": "The wind is strong, hold your hat.",
+      "german": "Der Wind ist stark, halt deinen Hut fest.",
+      "transliteration": "Der Wind ist stark, halt dein en Hut fest.",
+      "category": "Weather",
+      "generated_at": "2026-12-27T01:09:51.587738"
+    },
+    {
+      "english": "Sunshine breaks through, take a walk.",
+      "german": "Die Sonne kommt durch, geh kurz raus.",
+      "transliteration": "Dee Zon neh kommt durch, geh kurz raus.",
+      "category": "Weather",
+      "generated_at": "2026-12-27T01:09:51.587742"
     }
   ],
-  "last_updated": "2026-12-26T16:00:46.977667"
+  "last_updated": "2026-12-27T01:09:51.587744"
 }
