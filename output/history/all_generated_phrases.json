@@ -8561,7 +8561,28 @@
       "transliteration": "Dee Zon neh kommt durch, geh kurz raus.",
       "category": "Weather",
       "generated_at": "2026-12-27T01:09:51.587742"
+    },
+    {
+      "english": "I want your arms around me tonight.",
+      "german": "Ich will deine Arme heute Nacht um mich.",
+      "transliteration": "Ikh vil deïne arme heute na-xht um mich",
+      "category": "Love",
+      "generated_at": "2026-12-27T09:35:09.449206"
+    },
+    {
+      "english": "Take my hand, and breathe with me.",
+      "german": "Nimm meine Hand, und atme mit mir.",
+      "transliteration": "Nim meine hand, und aht-me mit mir",
+      "category": "Love",
+      "generated_at": "2026-12-27T09:35:09.449221"
+    },
+    {
+      "english": "No matter what, I choose you.",
+      "german": "Egal was kommt, ich wähle dich.",
+      "transliteration": "Eh-gal vas kommt, ikh väh-le dich",
+      "category": "Love",
+      "generated_at": "2026-12-27T09:35:09.449223"
     }
   ],
-  "last_updated": "2026-12-27T01:09:51.587744"
+  "last_updated": "2026-12-27T09:35:09.449225"
 }
