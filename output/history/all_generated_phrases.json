@@ -8645,7 +8645,28 @@
       "transliteration": "Schprekh freund-lich, auch too dir selbst.",
       "category": "Positive Life",
       "generated_at": "2026-12-28T10:30:55.879146"
+    },
+    {
+      "english": "Wishing you a joyful holiday season, stay safe.",
+      "german": "Ich wünsche dir eine fröhliche Feiertagszeit, bleib gesund.",
+      "transliteration": "Ikh WYunshe dir ainee fröyliche FAYrtags-tsait, bleib gay-zund",
+      "category": "Holidays",
+      "generated_at": "2026-12-28T20:37:17.415884"
+    },
+    {
+      "english": "Have a relaxing break, you deserve it.",
+      "german": "Genieß deine Auszeit, du hast sie verdient.",
+      "transliteration": "Gay-nyss dee-nah owss-tsait, du hast zee-zir dien-t",
+      "category": "Holidays",
+      "generated_at": "2026-12-28T20:37:17.415899"
+    },
+    {
+      "english": "May your holidays be peaceful and calm.",
+      "german": "Ich wünsche dir ruhige und entspannte Feiertage.",
+      "transliteration": "Ikh WYunshe dir roo-hi-ge unt ent-spannte FAYrtah-ge",
+      "category": "Holidays",
+      "generated_at": "2026-12-28T20:37:17.415900"
     }
   ],
-  "last_updated": "2026-12-28T10:30:55.879149"
+  "last_updated": "2026-12-28T20:37:17.415903"
 }
