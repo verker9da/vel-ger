@@ -8603,7 +8603,28 @@
       "transliteration": "Wo ist deine Sporttasche, übrigens?",
       "category": "Sports",
       "generated_at": "2026-12-27T16:48:01.845556"
+    },
+    {
+      "english": "I want to review my account activity.",
+      "german": "Ich möchte meine Kontobewegungen ansehen.",
+      "transliteration": "Ich möchte meine Konto-bewegungen ansehen.",
+      "category": "Finance",
+      "generated_at": "2026-12-28T01:54:41.261888"
+    },
+    {
+      "english": "Where can I download my monthly statement?",
+      "german": "Wo kann ich meinen Kontoauszug herunterladen?",
+      "transliteration": "Wo kann ich meinen Konto-auszug herunterladen?",
+      "category": "Finance",
+      "generated_at": "2026-12-28T01:54:41.261901"
+    },
+    {
+      "english": "Is my transfer already pending?",
+      "german": "Ist meine Überweisung noch in Bearbeitung?",
+      "transliteration": "Ist meine Über-wei-sung noch in Be-ar-bei-tung?",
+      "category": "Finance",
+      "generated_at": "2026-12-28T01:54:41.261903"
     }
   ],
-  "last_updated": "2026-12-27T16:48:01.845558"
+  "last_updated": "2026-12-28T01:54:41.261904"
 }
