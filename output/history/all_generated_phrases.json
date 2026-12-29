@@ -8708,7 +8708,28 @@
       "transliteration": "Deine freundlichkeit helet meinen ganzen tag",
       "category": "Happiness",
       "generated_at": "2026-12-29T10:10:10.623535"
+    },
+    {
+      "english": "Hope helps me get through this moment.",
+      "german": "Hoffnung hilft mir, diesen Moment durchzustehen.",
+      "transliteration": "Hoffnung hilf mihr, dizen Mo-ment durkhzu-steh-en.",
+      "category": "Hope",
+      "generated_at": "2026-12-29T17:42:18.881940"
+    },
+    {
+      "english": "I choose hope, even when it hurts.",
+      "german": "Ich wähle Hoffnung, auch wenn es wehtut.",
+      "transliteration": "Ich wähl-e Hoff-nung, auch wenn es weh-tut.",
+      "category": "Hope",
+      "generated_at": "2026-12-29T17:42:18.881949"
+    },
+    {
+      "english": "My heart remembers brighter days ahead.",
+      "german": "Mein Herz erinnert sich an bessere Tage.",
+      "transliteration": "Mein Herz erinner-t sich an bessere Tage.",
+      "category": "Hope",
+      "generated_at": "2026-12-29T17:42:18.881951"
     }
   ],
-  "last_updated": "2026-12-29T10:10:10.623537"
+  "last_updated": "2026-12-29T17:42:18.881953"
 }
