@@ -8750,7 +8750,28 @@
       "transliteration": "Mein kopf darf wandern, unt kommt zruck",
       "category": "Inner Peace",
       "generated_at": "2026-12-30T02:23:26.781151"
+    },
+    {
+      "english": "Good morning, nice to meet you.",
+      "german": "Guten Morgen, schön, Sie kennenzulernen.",
+      "transliteration": "Goo-ten Mor-gen, shön, zee ken-nen-zu-ler-nen.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-30T10:01:43.707036"
+    },
+    {
+      "english": "Good evening, how’s your day going?",
+      "german": "Guten Abend, wie läuft Ihr Tag?",
+      "transliteration": "Goo-ten A-bent, vi luuft Iir Tag?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-30T10:01:43.707051"
+    },
+    {
+      "english": "Excuse me, I’m looking for this address.",
+      "german": "Entschuldigung, ich suche diese Adresse.",
+      "transliteration": "En-tschul-di-gung, ich schoo-che diese Ad-res-se.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-30T10:01:43.707052"
     }
   ],
-  "last_updated": "2026-12-30T02:23:26.781153"
+  "last_updated": "2026-12-30T10:01:43.707054"
 }
