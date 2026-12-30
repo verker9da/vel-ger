@@ -8771,7 +8771,28 @@
       "transliteration": "En-tschul-di-gung, ich schoo-che diese Ad-res-se.",
       "category": "Basic Phrases",
       "generated_at": "2026-12-30T10:01:43.707052"
+    },
+    {
+      "english": "I breathe in, everything feels lighter.",
+      "german": "Ich atme ein, alles fühlt sich leichter.",
+      "transliteration": "Ik at-me in, al-les fühlt sich lykh-ter.",
+      "category": "Joy",
+      "generated_at": "2026-12-30T17:53:33.379331"
+    },
+    {
+      "english": "A friend texts, my smile comes back.",
+      "german": "Ein Freund schreibt, mein Lächeln kommt zurück.",
+      "transliteration": "Ein Froynd schraibt, mein Lé-cheln komt retro-k.",
+      "category": "Joy",
+      "generated_at": "2026-12-30T17:53:33.379342"
+    },
+    {
+      "english": "I drink water, and my energy returns.",
+      "german": "Ich trinke Wasser, und meine Energie kommt zurück.",
+      "transliteration": "Ik trín-ke Vas-ser, und mei-ne En-er-gie komt retro-k.",
+      "category": "Joy",
+      "generated_at": "2026-12-30T17:53:33.379343"
     }
   ],
-  "last_updated": "2026-12-30T10:01:43.707054"
+  "last_updated": "2026-12-30T17:53:33.379345"
 }
