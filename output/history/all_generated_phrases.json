@@ -8813,7 +8813,28 @@
       "transliteration": "Faehrt dis-er bus tsoom flughafen?",
       "category": "Travel",
       "generated_at": "2026-12-31T02:06:40.235356"
+    },
+    {
+      "english": "Slow down, let it settle in.",
+      "german": "Langsam, lass es sich setzen.",
+      "transliteration": "LANG-zam, lass es sich SET-tsen.",
+      "category": "Patience",
+      "generated_at": "2026-12-31T09:56:30.875622"
+    },
+    {
+      "english": "Wait a moment, then try again.",
+      "german": "Warte kurz, dann versuch es nochmal.",
+      "transliteration": "VAR-te kurz, dann vuh-SUHCH es NOHCH-mal.",
+      "category": "Patience",
+      "generated_at": "2026-12-31T09:56:30.875633"
+    },
+    {
+      "english": "Patience pays off, stay with it.",
+      "german": "Geduld lohnt sich, bleib dran.",
+      "transliteration": "GE-duld lohnt sich, bleib dran.",
+      "category": "Patience",
+      "generated_at": "2026-12-31T09:56:30.875634"
     }
   ],
-  "last_updated": "2026-12-31T02:06:40.235358"
+  "last_updated": "2026-12-31T09:56:30.875636"
 }
