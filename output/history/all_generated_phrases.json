@@ -8834,7 +8834,28 @@
       "transliteration": "GE-duld lohnt sich, bleib dran.",
       "category": "Patience",
       "generated_at": "2026-12-31T09:56:30.875634"
+    },
+    {
+      "english": "I’ll do it messy, then improve.",
+      "german": "Ich mach’s chaotisch, dann werde ich besser.",
+      "transliteration": "Ik mess’ chao-tish, dan werde ik besser",
+      "category": "Purpose",
+      "generated_at": "2026-12-31T17:42:22.428528"
+    },
+    {
+      "english": "I take one deep breath, start.",
+      "german": "Ich atme tief ein, und fang an.",
+      "transliteration": "Ik aat-me tief ein, und fang an",
+      "category": "Purpose",
+      "generated_at": "2026-12-31T17:42:22.428537"
+    },
+    {
+      "english": "Small steps today, big change later.",
+      "german": "Kleine Schritte heute, große Veränderung später.",
+      "transliteration": "Kli-ne schrit-te hoyte, große fer-an-de-rung spaa-ter",
+      "category": "Purpose",
+      "generated_at": "2026-12-31T17:42:22.428538"
     }
   ],
-  "last_updated": "2026-12-31T09:56:30.875636"
+  "last_updated": "2026-12-31T17:42:22.428540"
 }
