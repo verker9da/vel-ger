@@ -8792,7 +8792,28 @@
       "transliteration": "Ik trín-ke Vas-ser, und mei-ne En-er-gie komt retro-k.",
       "category": "Joy",
       "generated_at": "2026-12-30T17:53:33.379343"
+    },
+    {
+      "english": "Where can I check in for my flight?",
+      "german": "Wo kann ich für meinen Flug einchecken?",
+      "transliteration": "Voh kann ich fuur meinen flug eincheck-en?",
+      "category": "Travel",
+      "generated_at": "2026-12-31T02:06:40.235344"
+    },
+    {
+      "english": "I’d like a window seat, please.",
+      "german": "Ich hätte gern einen Platz am Fenster.",
+      "transliteration": "Ich hätt-e gern ein-en platz am fenster",
+      "category": "Travel",
+      "generated_at": "2026-12-31T02:06:40.235355"
+    },
+    {
+      "english": "Does this bus go to the airport?",
+      "german": "Fährt dieser Bus zum Flughafen?",
+      "transliteration": "Faehrt dis-er bus tsoom flughafen?",
+      "category": "Travel",
+      "generated_at": "2026-12-31T02:06:40.235356"
     }
   ],
-  "last_updated": "2026-12-30T17:53:33.379345"
+  "last_updated": "2026-12-31T02:06:40.235358"
 }
