@@ -8897,7 +8897,28 @@
       "transliteration": "Lass deinen Einsatz lauter sein als Angst.",
       "category": "Inspiration",
       "generated_at": "2027-01-01T10:24:16.688395"
+    },
+    {
+      "english": "The puppy wants to play right now.",
+      "german": "Der Welpe will jetzt spielen.",
+      "transliteration": "Der VEL-pe wil jetzt SPI-len",
+      "category": "Animals",
+      "generated_at": "2027-01-01T17:55:59.268427"
+    },
+    {
+      "english": "That dog seems a bit nervous today.",
+      "german": "Dieser Hund wirkt heute ein bisschen nervös.",
+      "transliteration": "Dies-er HUND wirks heute ein BIS-chen NEHR-vös",
+      "category": "Animals",
+      "generated_at": "2027-01-01T17:55:59.268441"
+    },
+    {
+      "english": "My parrot repeats everything I say.",
+      "german": "Mein Papagei wiederholt alles, was ich sage.",
+      "transliteration": "Mein pa-pa-GAI wie-der-HOLT al-les, was ich sA-ge",
+      "category": "Animals",
+      "generated_at": "2027-01-01T17:55:59.268442"
     }
   ],
-  "last_updated": "2027-01-01T10:24:16.688397"
+  "last_updated": "2027-01-01T17:55:59.268443"
 }
