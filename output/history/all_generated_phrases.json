@@ -8855,7 +8855,28 @@
       "transliteration": "Kli-ne schrit-te hoyte, große fer-an-de-rung spaa-ter",
       "category": "Purpose",
       "generated_at": "2026-12-31T17:42:22.428538"
+    },
+    {
+      "english": "You’re making progress, even if small.",
+      "german": "Du machst Fortschritte, auch wenn sie klein sind.",
+      "transliteration": "Du machst fortschritte, auch wenn sie klein sind",
+      "category": "Success",
+      "generated_at": "2027-01-01T02:22:58.735871"
+    },
+    {
+      "english": "Keep your pace, you’ll get there.",
+      "german": "Halte dein Tempo, du schaffst das.",
+      "transliteration": "Halte dein tempo, du schaffst das",
+      "category": "Success",
+      "generated_at": "2027-01-01T02:22:58.735883"
+    },
+    {
+      "english": "One sentence now, then another.",
+      "german": "Nur einen Satz jetzt, dann noch einen.",
+      "transliteration": "Nur einen satz jetzt, dann noch einen",
+      "category": "Success",
+      "generated_at": "2027-01-01T02:22:58.735885"
     }
   ],
-  "last_updated": "2026-12-31T17:42:22.428540"
+  "last_updated": "2027-01-01T02:22:58.735887"
 }
