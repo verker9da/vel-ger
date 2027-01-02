@@ -8918,7 +8918,28 @@
       "transliteration": "Mein pa-pa-GAI wie-der-HOLT al-les, was ich sA-ge",
       "category": "Animals",
       "generated_at": "2027-01-01T17:55:59.268442"
+    },
+    {
+      "english": "I’ve got time, I’ll say it.",
+      "german": "Ich hab Zeit, ich sag’s.",
+      "transliteration": "Ikh hab tsait, ikh sagss",
+      "category": "Confidence",
+      "generated_at": "2027-01-02T02:23:42.432342"
+    },
+    {
+      "english": "Slow down, and keep it simple.",
+      "german": "Langsam, und bleib bei Einfach.",
+      "transliteration": "Langsam, und bleib bai eynfakh",
+      "category": "Confidence",
+      "generated_at": "2027-01-02T02:23:42.432356"
+    },
+    {
+      "english": "I can pause, then continue smoothly.",
+      "german": "Ich kann kurz pausieren, dann weiter.",
+      "transliteration": "Ikh kann korts pausiiren, dann vaiter",
+      "category": "Confidence",
+      "generated_at": "2027-01-02T02:23:42.432358"
     }
   ],
-  "last_updated": "2027-01-01T17:55:59.268443"
+  "last_updated": "2027-01-02T02:23:42.432360"
 }
