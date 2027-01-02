@@ -8939,7 +8939,28 @@
       "transliteration": "Ikh kann korts pausiiren, dann vaiter",
       "category": "Confidence",
       "generated_at": "2027-01-02T02:23:42.432358"
+    },
+    {
+      "english": "I hit snooze, and then I rise.",
+      "german": "Ich drücke auf Snooze, dann stehe ich auf.",
+      "transliteration": "Ikh drük-ke af snooze, dann shtaykh ikh owf",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-02T09:43:25.730499"
+    },
+    {
+      "english": "I pull on my clothes quickly.",
+      "german": "Ich ziehe mich schnell an.",
+      "transliteration": "Ikh tsie-he mich shnell an",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-02T09:43:25.730513"
+    },
+    {
+      "english": "I brush my teeth before breakfast.",
+      "german": "Ich putze mir die Zähne vor dem Frühstück.",
+      "transliteration": "Ikh poot-se mir dee tsen-ne vor dem fruh-stük",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-02T09:43:25.730515"
     }
   ],
-  "last_updated": "2027-01-02T02:23:42.432360"
+  "last_updated": "2027-01-02T09:43:25.730516"
 }
